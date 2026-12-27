@@ -152,7 +152,7 @@ const x64Only = [
 const allSupportedArchitectures = [
   ...x64Only,
   { runner: 'ubuntu-24.04-arm', artifact: 'linux-arm64', publicationMode: 'strict' },
-  { runner: 'macos-14', artifact: 'darwin-arm64', publicationMode: 'strict' },
+  { runner: 'macos-15', artifact: 'darwin-arm64', publicationMode: 'strict' },
   { runner: 'windows-11-arm', artifact: 'win32-arm64', publicationMode: 'recoverable' },
 ];
 

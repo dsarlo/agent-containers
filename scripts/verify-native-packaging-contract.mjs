@@ -17,7 +17,7 @@ const requiredNativeBuilds = [
   { runner: 'ubuntu-latest', artifact: 'linux-x64', publicationMode: 'strict' },
   { runner: 'ubuntu-24.04-arm', artifact: 'linux-arm64', publicationMode: 'strict' },
   { runner: 'macos-15-intel', artifact: 'darwin-x64', publicationMode: 'strict' },
-  { runner: 'macos-14', artifact: 'darwin-arm64', publicationMode: 'strict' },
+  { runner: 'macos-15', artifact: 'darwin-arm64', publicationMode: 'strict' },
   { runner: 'windows-latest', artifact: 'win32-x64', publicationMode: 'recoverable' },
   { runner: 'windows-11-arm', artifact: 'win32-arm64', publicationMode: 'recoverable' },
 ];
